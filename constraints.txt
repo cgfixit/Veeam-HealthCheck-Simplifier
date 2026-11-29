@@ -12,7 +12,7 @@ attrs==26.1.0
     # via zeep
 build==1.6.1
     # via vhc-simplifier (pyproject.toml:release)
-certifi==2026.10.23
+certifi==2026.11.20
     # via
     #   vhc-simplifier (pyproject.toml)
     #   httpcore
@@ -20,15 +20,15 @@ certifi==2026.10.23
     #   requests
 cffi==2.1.1 ; platform_python_implementation != 'PyPy'
     # via cryptography
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via requests
 colorama==0.4.6 ; os_name == 'nt' or sys_platform == 'win32'
     # via
     #   build
     #   pytest
-coverage==7.17.3
+coverage==7.17.5
     # via pytest-cov
-cronsim==2.8
+cronsim==2.9
     # via vhc-simplifier (pyproject.toml)
 cryptography==50.0.2
     # via
@@ -60,9 +60,9 @@ macholib==1.16.4 ; sys_platform == 'darwin'
     # via pyinstaller
 more-itertools==11.2.1
     # via simple-salesforce
-numpy==2.5.4
+numpy==2.5.5
     # via pandas
-packaging==26.3
+packaging==26.4
     # via
     #   build
     #   pyinstaller
@@ -72,7 +72,7 @@ pandas==3.1.1
     # via vhc-simplifier (pyproject.toml)
 pefile==2024.8.26 ; sys_platform == 'win32'
     # via pyinstaller
-platformdirs==4.14.5
+platformdirs==4.14.8
     # via zeep
 pluggy==1.7.0
     # via
@@ -113,13 +113,13 @@ requests-file==3.0.1
     # via zeep
 requests-toolbelt==1.0.0
     # via zeep
-ruff==0.17.5
+ruff==0.17.6
     # via vhc-simplifier (pyproject.toml)
 setuptools==84.2.1
     # via
     #   vhc-simplifier (pyproject.toml:release)
     #   pyinstaller
-simple-salesforce==1.12.10
+simple-salesforce==1.12.11
     # via vhc-simplifier (pyproject.toml)
 typing-extensions==4.16.0
     # via
